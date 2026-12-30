@@ -1,0 +1,14 @@
+# Normalize text files to LF
+* text=auto eol=lf
+
+# Preserve Windows script compatibility
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary image assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.pdf binary
